@@ -1,0 +1,52 @@
+{
+    "manifest_version": 3,
+    "name": "Article Analyst Pro",
+    "version": "1.0",
+    "description": "Analyzes online articles for structure, bias, and language patterns.",
+    "permissions": [
+        "activeTab",
+        "scripting",
+        "storage"
+    ],
+    "host_permissions": [
+        "https://YOUR_DOMAIN.com/*"
+    ],
+    "background": {
+        "service_worker": "background/background.js"
+    },
+    "action": {
+        "default_popup": "popup/index.html",
+        "default_icon": {
+            "16": "assets/owl_icon.png",
+            "48": "assets/owl_icon.png",
+            "128": "assets/owl_icon.png"
+        }
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "https://YOUR_DOMAIN.com/*"
+            ],
+            "js": [
+                "content/content.js"
+            ],
+            "css": [
+                "content/content.css"
+            ]
+        }
+    ],
+    "web_accessible_resources": [
+        {
+            "resources": [
+                "assets/owl_icon.png",
+                "pages/*.html",
+                "pages/*.css",
+                "sidebar/index.html",
+                "data/analysis_data.json"
+            ],
+            "matches": [
+                "https://YOUR_DOMAIN.com/*"
+            ]
+        }
+    ]
+}
