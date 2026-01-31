@@ -1,7 +1,7 @@
 document.addEventListener('DOMContentLoaded', () => {
 
     // CONFIGURATION: Set your deployed domain here
-    const DEMO_BASE_URL = 'https://YOUR_DOMAIN.com/web/article.html';
+    const DEMO_BASE_URL = 'https://github.com/LilliFee008/Ninoxity.git';
 
     function openArticle(id) {
         const url = `${DEMO_BASE_URL}?id=${id}`;
